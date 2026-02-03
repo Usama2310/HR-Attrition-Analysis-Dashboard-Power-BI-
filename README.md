@@ -69,7 +69,6 @@ Addition of time-based attrition trends
 Development of predictive attrition analysis
 
 Dashboard Preview
-
 A static preview of the Power BI dashboard is provided below.
-
 For full interactivity, download the .pbix file and open it in Power BI Desktop.
+![Dashboard Preview](HRDashboard.png)
